@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codbargamyt-a11y.github.io/Davood-ataei/sitemap.xml
